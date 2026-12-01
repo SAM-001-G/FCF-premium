@@ -53,13 +53,28 @@ export default function Home() {
 
   return (
     <PublicLayout>
-      <div className="hero">
-        <div className="eyebrow">Faith in Christ Fellowship</div>
-        <h1>The Mountain of Possibilities</h1>
-        <p>Where Faith Meets Possibility. Join a family where God makes the impossible, possible.</p>
-        <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <Link to="/visit" className="btn btn-gold">Plan Your Visit</Link>
-          <Link to="/sermons" className="btn btn-outline">Watch a Sermon</Link>
+      <div className="hero hero-photo">
+        <div className="hero-photo-bg">
+          <picture>
+            <source srcSet="/images/hero-church.webp" type="image/webp" />
+            <img
+              src="/images/hero-church.jpg"
+              alt="Faith in Christ Fellowship church building"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+            />
+          </picture>
+        </div>
+        <div className="hero-photo-fade" aria-hidden="true" />
+        <div className="hero-photo-content">
+          <div className="eyebrow">Faith in Christ Fellowship</div>
+          <h1>The Mountain of Possibilities</h1>
+          <p>Where Faith Meets Possibility. Join a family where God makes the impossible, possible.</p>
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
+            <Link to="/visit" className="btn btn-gold">Plan Your Visit</Link>
+            <Link to="/sermons" className="btn btn-outline">Watch a Sermon</Link>
+          </div>
         </div>
       </div>
 
